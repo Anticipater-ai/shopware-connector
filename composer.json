@@ -1,0 +1,26 @@
+{
+  "name": "anticipater/shopware-ai-maintenance",
+  "description": "Anticipater KI Workspace Connector für anonymisierte Shopware Wartung.",
+  "type": "shopware-platform-plugin",
+  "license": "proprietary",
+  "require": {
+    "shopware/core": "^6.6",
+    "symfony/http-client": "^7.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Anticipater\\AiMaintenance\\": "src/"
+    }
+  },
+  "extra": {
+    "shopware-plugin-class": "Anticipater\\AiMaintenance\\AnticipaterAiMaintenance",
+    "label": {
+      "de-DE": "Anticipater KI Wartung",
+      "en-GB": "Anticipater AI Maintenance"
+    },
+    "description": {
+      "de-DE": "Synchronisiert anonymisierte Datenbank-Backups und Projektdateien ohne Media in den Anticipater Workspace.",
+      "en-GB": "Synchronizes anonymized database backups and project files without media into the Anticipater Workspace."
+    }
+  }
+}
